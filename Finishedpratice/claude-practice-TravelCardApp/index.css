@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgba(245, 245, 245, 0.938);
+  color: #090909;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.country-img {
+  width: 480px;
+}
+
+.logoImg {
+  width: 160px;
+}
+
+footer {
+  background-color: #F55A5A;
+  font-size: 0.65rem;
+  color: white;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  background-image: url(images/logo.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 1000px;
+
+}
+
+.card {
+  margin: 20px 60px 80px;
+
+}
+
+
+.card > img {
+  border-radius: 40px;
+}
+
+.card h2,
+.card p {
+  margin-left: 20px;
+}
+

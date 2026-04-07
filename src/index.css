@@ -1,49 +1,67 @@
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: rgba(245, 245, 245, 0.938);
-  color: #090909;
-  margin: 0;
   box-sizing: border-box;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-.country-img {
-  width: 480px;
-}
-
-.logoImg {
-  width: 160px;
-}
-
-footer {
-  background-color: #F55A5A;
-  font-size: 0.65rem;
-  color: white;
-  margin: 0 auto;
+header {
   display: flex;
   align-items: center;
   justify-content: center;
+  background-color: #F55A5A;
+  color: rgb(250, 253, 255);
+  height: 100px;
+  border-radius: 30px 30px 0 0; /* l-top r-top r-bottom */
+  gap: 20px;
 }
 
-main {
-  background-image: url(images/logo.png);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 1000px;
-
+header > img,
+header > h1 {
+  
 }
 
-.card {
-  margin: 20px 60px 80px;
+header > img {
+  width: 80px;
+  padding: 0;
+}
 
+header > h1 {
+  font-size: 1.8rem;
+}
+
+.journal-entry {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin: 40px 20px;
+}
+
+.marker {
+  width: 25px;
+}
+
+.main-image-container {
+  width: 296px;
+  height: 368px;
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.main-image {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.main-detail > .info-header > h2 {
+  margin: 0 20px 0 6px;
 }
 
 
-.card > img {
-  border-radius: 40px;
-}
 
-.card h2,
-.card p {
-  margin-left: 20px;
+.info-header {
+  display: flex;
+  align-items: center;
+  margin-left: -2px;
 }
 
