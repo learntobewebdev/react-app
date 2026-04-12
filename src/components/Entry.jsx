@@ -1,28 +1,46 @@
-import JapanImg from "../images/Japan.jpg";
-import Marker from "../images/maker.png"
+import markerIcon from "/images/maker.png";
 
-export default function Entry() {
+export default function Entry(props) {
   return (
-    <article className="journal-entry">
-      <div className="main-image-container">
-        <img src={JapanImg} className="main-image" alt="Japan image" />
-      </div>
-      <div className="main-detail">
-        <div className="info-header">
-          <img src={Marker} className="marker" alt="maker" />
-          <h2>Japan</h2>
-          <a href="https://www.google.com/maps/place/Mount+Fuji/@35.3606421,138.7170637,15z/data=!3m1!4b1!4m6!3m5!1s0x6019629a42fdc899:0xa6a1fcc916f3a4df!8m2!3d35.3606255!4d138.7273634!16zL20vMGNrczA?entry=ttu">
-            View on Google Maps
-          </a>
+    <>
+      <main>
+        <div className="image-container">
+          <img
+            src={props.entry.img.src}
+            className="country-image"
+            alt={props.entry.img.alt}
+          />
         </div>
-        <h1>Mount Fuji</h1>
-        <h3>12 Jan, 2021 - 24 Jan, 2021</h3>
-        <p>
-          Mount Fuji is the tallest mountain in Japan, standing at 3,776 meters
-          (12,380 feet). Mount Fuji is the single most popular tourist site in
-          Japan, for both Japanese and foreign tourists.
-        </p>
-      </div>
-    </article>
+        <div className="main-info">
+          <div className="info-header-container">
+            <img src={markerIcon} className="marker" />
+            <h3>{props.entry.country}</h3>
+            <a
+              href={props.entry.googleMapsLink}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on Google Maps
+            </a>
+          </div>
+          <h1>{props.entry.title}</h1>
+          <h2>{props.entry.dates}</h2>
+          <p>{props.entry.text}</p>
+        </div>
+      </main>
+      <hr />
+    </>
   );
 }
+
+// export default function App() {
+//   const jokeElement = jokeData.map(joke => (
+//     <Joke key={joke.id} setup={joke.setup} punchline={joke.punchline}/>
+//   ));
+
+//   return (
+//     <main>
+//       {jokeElement}
+//     </main>
+//   )
+// }
